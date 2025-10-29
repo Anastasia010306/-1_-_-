@@ -1,0 +1,29 @@
+:root {
+    --menu-height: 85px;
+    --menu-bg-color: var(--color-bg-accent);
+    --menu-text-color: var(--color-text);
+    --menu-hover-color: var(--color-accent);
+  }
+  
+  .menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    height: var(--menu-height);
+    background-color: var(--menu-bg-color);
+    list-style: none;
+    box-shadow: var(--shadow-light);
+  }
+  
+  .menu__item a {
+    text-decoration: none;
+    color: var(--menu-text-color);
+    font-size: var(--font-size-h3);
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .menu__item a:hover {
+    color: var(--menu-hover-color);
+  }  

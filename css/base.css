@@ -1,0 +1,35 @@
+:root {
+    /* КОЛЬОРИ */
+    --color-bg-light: #fff9fb;          
+    --color-bg-accent: #ffe5ef;        
+    --color-primary: #f7c6d9;           
+    --color-accent: #b3367a;           
+    --color-text: #333333;            
+    --color-white: #ffffff;
+  
+    /* ШРИФТИ */
+    --font-family-main: "Segoe UI", sans-serif;
+    --font-family-h: "Playfair Display", serif;
+    --font-size-h1: 52px;
+    --font-size-h2: 32px;
+    --font-size-h3: 22px;
+    --font-size-small: 14px;
+  
+    /* РОЗМІРИ */
+    --width-page: 1440px;
+    --width-sidebar: 280px;
+    --height-header: 230px;
+    --height-footer: 100px;
+    --gap-main: 20px;
+  
+    /* ДЕКОР */
+    --padding-block: 20px;
+    --border-radius: 10px;
+    --shadow-light: 0 2px 5px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.2);
+  
+    /* АДАПТИВ */
+    --breakpoint-tablet: 1024px;
+    --breakpoint-mobile: 768px;
+  }
+  

@@ -1,0 +1,22 @@
+:root {
+    --footer-bg-color: var(--color-primary);
+    --footer-text-color: var(--color-text);
+    --footer-border-color: var(--color-accent);
+    --footer-height: var(--height-footer);
+    --footer-font-size: var(--font-size-h3);
+  }
+  
+  .footer {
+    width: 100%;
+    height: var(--footer-height);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--footer-bg-color);
+    color: var(--footer-text-color);
+    border-top: 1px solid var(--footer-border-color);
+    text-align: center;
+    font-size: var(--footer-font-size);
+    padding-top: 20px;
+    box-shadow: var(--shadow-light);
+  }  

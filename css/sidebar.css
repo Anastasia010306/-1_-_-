@@ -1,0 +1,38 @@
+:root {
+    --sidebar-width: var(--width-sidebar);
+    --sidebar-bg: var(--color-bg-accent);
+    --sidebar-padding: var(--padding-block);
+    --sidebar-text-color: var(--color-accent);
+  }
+  
+  .sidebar {
+    flex: 1 1 var(--sidebar-width);
+    background-color: var(--sidebar-bg);
+    border-radius: var(--border-radius);
+    padding: var(--sidebar-padding);
+    box-shadow: var(--shadow-light);
+  }
+  
+  .sidebar h3 {
+    font-size: var(--font-size-h3);
+    margin-bottom: 10px;
+    color: var(--color-text);
+  }
+  
+  .sidebar__list {
+    list-style: none;
+  }
+  
+  .sidebar__list li {
+    margin: 8px 0;
+  }
+  
+  .sidebar__list a {
+    text-decoration: none;
+    color: var(--sidebar-text-color);
+    transition: color 0.3s ease;
+  }
+  
+  .sidebar__list a:hover {
+    color: var(--color-accent);
+  }  
